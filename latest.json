@@ -1,14 +1,14 @@
 {
- "notes": "New: admin dashboard, faster deactivation, 3D atlas topic presets, phone sidebar fix",
- "made": "2026-12-20 13:40",
+ "notes": "New: welcome and sign-up pages, then free preview, plans and activation",
+ "made": "2026-12-20 14:42",
  "windows": {
-  "build": "20261220133001",
-  "url": "https://github.com/StarknessMonster/stark-physiology-updates/releases/download/v2026.12.20-1340/resources.neu",
-  "sha256": "c413da85b6a2879a6a491a17b58cf1e54e2d016aa8ec19a3884a4b51b8f51ecc",
-  "size": 286794507
+  "build": "20261220144016",
+  "url": "https://github.com/StarknessMonster/stark-physiology-updates/releases/download/v2026.12.20-1442/resources.neu",
+  "sha256": "66a21d48d5d63040d539c0d9f57b4a0366449ab0507c2afdf11b4f77f3492fe5",
+  "size": 326268925
  },
  "android": {
-  "build": "20261220133611",
+  "build": "20261220144153",
   "url": "https://github.com/StarknessMonster/stark-physiology-updates/releases/latest/download/Stark-Physiology.apk"
  }
 }
