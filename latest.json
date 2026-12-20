@@ -1,0 +1,14 @@
+{
+ "notes": "New: admin dashboard, faster deactivation, 3D atlas topic presets, phone sidebar fix",
+ "made": "2026-12-20 13:40",
+ "windows": {
+  "build": "20261220133001",
+  "url": "https://github.com/StarknessMonster/stark-physiology-updates/releases/download/v2026.12.20-1340/resources.neu",
+  "sha256": "c413da85b6a2879a6a491a17b58cf1e54e2d016aa8ec19a3884a4b51b8f51ecc",
+  "size": 286794507
+ },
+ "android": {
+  "build": "20261220133611",
+  "url": "https://github.com/StarknessMonster/stark-physiology-updates/releases/latest/download/Stark-Physiology.apk"
+ }
+}
