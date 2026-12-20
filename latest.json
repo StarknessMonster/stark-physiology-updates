@@ -1,14 +1,14 @@
 {
- "notes": "New: welcome and sign-up pages, then free preview, plans and activation",
- "made": "2026-12-20 14:42",
+ "notes": "Fix: sign-up now leads to the free preview; tour no longer asks your name twice",
+ "made": "2026-12-20 15:40",
  "windows": {
-  "build": "20261220144016",
-  "url": "https://github.com/StarknessMonster/stark-physiology-updates/releases/download/v2026.12.20-1442/resources.neu",
-  "sha256": "66a21d48d5d63040d539c0d9f57b4a0366449ab0507c2afdf11b4f77f3492fe5",
-  "size": 326268925
+  "build": "20261220153757",
+  "url": "https://github.com/StarknessMonster/stark-physiology-updates/releases/download/v2026.12.20-1540/resources.neu",
+  "sha256": "a3a1164e98b15d23dcc7594183b354665c47a903af39477ee28d6a312d11337b",
+  "size": 326282605
  },
  "android": {
-  "build": "20261220144153",
+  "build": "20261220153919",
   "url": "https://github.com/StarknessMonster/stark-physiology-updates/releases/latest/download/Stark-Physiology.apk"
  }
 }
